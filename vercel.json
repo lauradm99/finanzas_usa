@@ -1,4 +1,32 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/index-2", "destination": "/", "permanent": true },
+    { "source": "/privacidad", "destination": "/politica-de-privacidad", "permanent": true },
+    { "source": "/credito", "destination": "/categorias", "permanent": true },
+    { "source": "/impuestos", "destination": "/categorias/impuestos", "permanent": true },
+    { "source": "/inversiones", "destination": "/categorias/inversiones", "permanent": true },
+    { "source": "/seguros", "destination": "/categorias", "permanent": true },
+    { "source": "/guias", "destination": "/articulos", "permanent": true },
+    { "source": "/guias/:slug*", "destination": "/articulos", "permanent": true },
+    { "source": "/blog/:slug*", "destination": "/blog", "permanent": true },
+    { "source": "/articulos/populares", "destination": "/articulos", "permanent": true },
+    { "source": "/articulos/credito-con-itin", "destination": "/articulos", "permanent": true },
+    { "source": "/articulos/fechas-clave-taxes-2025", "destination": "/articulos", "permanent": true },
+    { "source": "/articulos/prestamos-personales", "destination": "/articulos", "permanent": true },
+    { "source": "/comparativas/tarjetas-credito", "destination": "/comparativas/comparativa-de-tarjetas-de-cr-dito", "permanent": true },
+    { "source": "/diccionario/401k", "destination": "/diccionario/401-k", "permanent": true },
+    { "source": "/diccionario/interes-compuesto", "destination": "/diccionario/inter-s-compuesto-definici-n-y-ejemplo", "permanent": true },
+    { "source": "/herramientas/calculadoras-financieras", "destination": "/herramientas", "permanent": true },
+    { "source": "/herramientas/calculadora-impuestos", "destination": "/herramientas/calculadora-de-impuestos", "permanent": true },
+    { "source": "/herramientas/calculadora-interes-compuesto", "destination": "/herramientas/calculadora-de-inter-s-compuesto", "permanent": true },
+    { "source": "/herramientas/calculadora-jubilacion", "destination": "/herramientas/calculadora-de-jubilaci-n-401k-ira", "permanent": true },
+    { "source": "/herramientas/calculadora-hipoteca", "destination": "/herramientas/calculadora-de-refinanciamiento", "permanent": true },
+    { "source": "/herramientas/calculadora-deuda-tarjetas", "destination": "/herramientas", "permanent": true },
+    { "source": "/herramientas/calculadora-prestamos-auto", "destination": "/herramientas", "permanent": true },
+    { "source": "/herramientas/creador-presupuestos", "destination": "/herramientas/calculadora-de-presupuesto-mensual-50-30-20", "permanent": true },
+    { "source": "/herramientas/simulador-presupuesto", "destination": "/herramientas/calculadora-de-presupuesto-mensual-50-30-20", "permanent": true }
+  ]
 }
